@@ -17,7 +17,8 @@ import {
   Activity,
   CheckCircle2,
   Clock,
-  Receipt
+  Receipt,
+  Watch
 } from 'lucide-react';
 
 const DashboardLayout = () => {
@@ -55,6 +56,7 @@ const DashboardLayout = () => {
     { name: 'Home', label: 'My Schedule', href: '/dashboard', icon: Home, exact: true },
     { name: 'Appointments', label: 'Appointments', href: '/dashboard/appointments', icon: Calendar },
     { name: 'Progress', label: 'Recovery Progress', href: '/dashboard/progress', icon: TrendingUp },
+    { name: 'Connect', label: 'AlignCare Connect', href: '/dashboard/connect', icon: Watch, badge: 'Devices' },
     { name: 'Billing', label: 'Billing & Invoices', href: '/dashboard/invoices', icon: Receipt },
     { name: 'Profile', label: 'Health Profile', href: '/dashboard/profile', icon: User },
   ];

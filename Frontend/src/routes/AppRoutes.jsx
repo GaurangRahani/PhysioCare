@@ -17,6 +17,7 @@ import ExerciseSessionPage from '../features/dashboard/pages/ExerciseSessionPage
 import SessionCompletePage from '../features/dashboard/pages/SessionCompletePage';
 import ProfilePage from '../features/dashboard/pages/ProfilePage.jsx';
 import InvoicesPage from '../features/dashboard/pages/InvoicesPage.jsx';
+import AlignCareConnect from '../features/dashboard/pages/AlignCareConnect';
 
 import DoctorLayout from '../features/doctor/layout/DoctorLayout';
 import DoctorDashboard from '../features/doctor/pages/DoctorDashboard';
@@ -85,6 +86,8 @@ const AppRoutes = () => {
         <Route index element={<PatientDashboard />} />
         <Route path="appointments" element={<AppointmentsPage />} />
         <Route path="progress" element={<ProgressPage />} />
+        <Route path="connect" element={<AlignCareConnect />} />
+        <Route path="devices" element={<Navigate to="/dashboard/connect" replace />} />
         <Route path="invoices" element={<InvoicesPage />} />
         <Route path="billing" element={<Navigate to="/dashboard/invoices" replace />} />
         <Route path="profile" element={<ProfilePage />} />
