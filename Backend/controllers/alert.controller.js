@@ -39,7 +39,7 @@ export const getPendingAlerts = async (req, res) => {
           eq(treatmentPlans.doctor_id, doctorId),
           eq(exerciseLogs.doctor_reviewed, false),
           or(
-            gte(exerciseLogs.pain_level, 8),
+            gte(exerciseLogs.pain_level, 9),
             eq(exerciseLogs.issue_type, 'new_symptom'),
           ),
         ),

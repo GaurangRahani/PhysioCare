@@ -280,13 +280,13 @@ export const getExerciseLogs = async (req, res) => {
 
     const flagged = logs.filter(
       (log) =>
-        (log.pain_level != null && log.pain_level >= 7) ||
+        (log.pain_level != null && log.pain_level >= 9) ||
         log.issue_type != null ||
         log.is_skipped,
     );
     const normal = logs.filter(
       (log) =>
-        (log.pain_level == null || log.pain_level < 7) &&
+        (log.pain_level == null || log.pain_level < 9) &&
         log.issue_type == null &&
         !log.is_skipped,
     );

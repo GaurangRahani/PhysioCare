@@ -866,7 +866,7 @@ const StartConsultation = () => {
                                       <td className="py-2.5 px-4">
                                         {log.pain_level != null ? (
                                           <span className={`text-[11px] font-mono font-medium px-2 py-0.5 rounded-md ${
-                                            log.pain_level >= 7
+                                            log.pain_level >= 9
                                               ? 'badge-semantic-error'
                                               : log.pain_level > 3
                                               ? 'badge-semantic-warning'

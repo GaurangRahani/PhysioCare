@@ -66,7 +66,7 @@ const PatientComplianceTab = ({ patientId }) => {
   const renderPainBadge = (pain) => {
     if (pain == null) return <span className="text-gray-400">-</span>;
     let colorClass = 'bg-success text-white';
-    if (pain >= 7) colorClass = 'bg-danger text-white';
+    if (pain >= 9) colorClass = 'bg-danger text-white';
     else if (pain >= 4) colorClass = 'bg-yellow-500 text-white';
     
     return (

@@ -660,7 +660,13 @@ const ProgressPage = () => {
                                   <td className="py-1.5 font-mono text-[#8A8A8A]">{logIdx + 1}</td>
                                   <td className="py-1.5">
                                     {log.pain_level !== null ? (
-                                      <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-medium bg-[#FFF2CC] text-[#8A6116]">
+                                      <span className={`inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-medium ${
+                                        log.pain_level <= 3
+                                          ? 'bg-[#D9F7C3] text-[#245B19]'
+                                          : log.pain_level <= 8
+                                          ? 'bg-[#FFF2CC] text-[#8A6116]'
+                                          : 'bg-[#FCE4E4] text-[#B81818]'
+                                      }`}>
                                         {log.pain_level}/10
                                       </span>
                                     ) : '—'}

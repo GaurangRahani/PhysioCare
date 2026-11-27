@@ -131,7 +131,7 @@ const ExerciseSessionPage = () => {
         throw new Error(data.message || 'Error saving');
       }
 
-      if (painLevel >= 7) {
+      if (painLevel >= 9) {
         setShowHighPainModal(true);
         return;
       }
@@ -381,7 +381,7 @@ const ExerciseSessionPage = () => {
                 <span className={`text-[11px] font-mono font-bold px-2 py-0.5 rounded-full ${
                   painLevel <= 3 
                     ? 'bg-[#D9F7C3] text-[#245B19]' 
-                    : painLevel <= 6 
+                    : painLevel <= 8 
                     ? 'bg-[#FFF2CC] text-[#8A6116]' 
                     : 'bg-[#FCE4E4] text-[#B81818]'
                 }`}>
