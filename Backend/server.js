@@ -1,3 +1,7 @@
+import net from 'node:net';
+if (net.setDefaultAutoSelectFamily) net.setDefaultAutoSelectFamily(false);
+if (net.setDefaultAutoSelectFamilyAttemptTimeout) net.setDefaultAutoSelectFamilyAttemptTimeout(10000);
+
 import dns from 'node:dns';
 dns.setDefaultResultOrder('ipv4first');
 
@@ -20,6 +24,7 @@ import alertRoutes from './routes/alert.routes.js';
 import authRoutes from './routes/auth.routes.js';
 import adminRoutes from './routes/admin.routes.js';
 import clinicRoutes from './routes/clinic.routes.js';
+import connectRoutes from './routes/connect.routes.js';
 import { startExpiryJob, startMissedScheduleSweep, startNoShowSweep } from './jobs/expiry.job.js';
 
 const app = express();
@@ -52,6 +57,7 @@ app.use('/api/exercise-logs', exerciseLogRoutes);
 app.use('/api/alerts', alertRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/clinic', clinicRoutes); // Public — no auth
+app.use('/api/connect', connectRoutes); // AlignCare Connect Wearable Hub
 
 app.get('/', (req, res) => {
   res.send('AlignCare API is running!');
